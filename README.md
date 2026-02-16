@@ -1,4 +1,4 @@
-# אופיסנס – עמוד נחיתה
+# אוטומציה ו AI– עמוד נחיתה
 
 עמוד נחיתה פשוט לעסק אוטומציות ו-AI, עם טופס יצירת קשר ושליחת מייל אוטומטית דרך Resend.
 
@@ -41,11 +41,11 @@ git init
 git add .
 git commit -m "Initial commit: landing page + Resend"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/ofisense.git
+git remote add origin https://github.com/YOUR_USERNAME/project.git
 git push -u origin main
 ```
 
-(החלף `YOUR_USERNAME` ו-`ofisense` בשם המשתמש והריפו שלך.)
+(החלף `YOUR_USERNAME` ו-`project` בשם המשתמש והריפו שלך.)
 
 ## פריסה ב-Vercel
 
